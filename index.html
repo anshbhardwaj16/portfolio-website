@@ -204,9 +204,44 @@
 
         <!-- Secondary Case Studies Grid -->
         <div class="systems-grid">
+          <article class="system-card system-card-highlight">
+            <div class="card-head">
+              <span class="mono-tag accent-text">02 / HACKATHON · 1ST RUNNER-UP</span>
+              <span class="card-year">DEC 2026</span>
+            </div>
+            <h3>ResQ: Self-Healing Dead Letter Queue</h3>
+            <p>
+              An agent pipeline that diagnoses, fixes and routes failed queue messages, calling an LLM only when rules can't decide. Triaged a simulated <strong>40,000-message outage</strong> by rules alone with <strong>0 model calls</strong>, and made <strong>0 wrong automatic actions</strong> across a 30-case synthetic benchmark (24/30 resolved by rules).
+            </p>
+            <details class="case-study">
+              <summary class="case-study-toggle">Read case study</summary>
+              <div class="case-study-body">
+                <p>
+                  Failed messages sit in dead letter queues until someone notices. ResQ watches the queue and classifies each failure, using rules first and an LLM only when needed. It then routes the message to an auto-replay, a repair awaiting approval, a grouped email or a ticket.
+                </p>
+                <p>
+                  A tested policy gate decides, using a confidence floor, a retry limit and a blast-radius cap. Repairs are tested code, never written by the model: an LLM reviewer approves the safe ones and a person approves the rest.
+                </p>
+                <p>
+                  On synthetic data, ResQ made <strong>0 wrong automatic actions</strong> across <strong>30 labelled cases</strong>. A simulated <strong>40,000-message outage</strong> was triaged by rules alone, with zero model calls, and raised a single spike alert with an email and a ticket.
+                </p>
+                <p class="case-study-role">
+                  <strong>My role:</strong> I built the agents, policy engine, dashboard and benchmark (team of 4).
+                </p>
+              </div>
+            </details>
+            <div class="tech-list">
+              <span>Python</span>
+              <span>LLM</span>
+              <span>Rules engine</span>
+              <span>SQLite</span>
+              <span>Human-in-the-loop</span>
+            </div>
+          </article>
+
           <article class="system-card">
             <div class="card-head">
-              <span class="mono-tag">02 / ENTERPRISE PLATFORM</span>
+              <span class="mono-tag">03 / ENTERPRISE PLATFORM</span>
               <span class="card-year">200 MAU</span>
             </div>
             <h3>OmniSpark &amp; RAGENTS — Agentic SDLC Platform</h3>
@@ -224,7 +259,7 @@
 
           <article class="system-card">
             <div class="card-head">
-              <span class="mono-tag">03 / LOCAL-FIRST AGENTIC RAG</span>
+              <span class="mono-tag">04 / LOCAL-FIRST AGENTIC RAG</span>
               <span class="card-year">LANGGRAPH</span>
             </div>
             <h3>AI Research Agent — Local-First RAG System</h3>
@@ -243,7 +278,7 @@
 
           <article class="system-card">
             <div class="card-head">
-              <span class="mono-tag">04 / OBSERVABILITY &amp; CI/CD</span>
+              <span class="mono-tag">05 / OBSERVABILITY &amp; CI/CD</span>
               <span class="card-year">AIRFLOW 2 → 3</span>
             </div>
             <h3>Airflow 3 Migration, AutoDAG &amp; CI/CD Gates</h3>
@@ -345,11 +380,11 @@
           </div>
           <div class="skill-row">
             <div class="skill-cat">GenAI &amp; Agentic Systems</div>
-            <div class="skill-items">LangGraph, LangChain, Tool-Calling Agents, Multi-Agent Orchestration, RAG, Vector Embeddings, Semantic Search, Prompt Engineering, ChromaDB, Ollama, Sentence-Transformers, OpenAI, Claude, Gemini</div>
+            <div class="skill-items">LangGraph, LangChain, Tool-Calling Agents, Multi-Agent Orchestration, Rules Engines, Policy Gates, Human-in-the-Loop, RAG, Vector Embeddings, Semantic Search, Prompt Engineering, ChromaDB, Ollama, Sentence-Transformers, OpenAI, Claude, Gemini</div>
           </div>
           <div class="skill-row">
             <div class="skill-cat">Automation &amp; DevOps</div>
-            <div class="skill-items">Docker, Git, GitHub Actions, CI/CD, Selenium, Jira, ServiceNow, Power Automate, Copilot Studio</div>
+            <div class="skill-items">Docker, Git, GitHub Actions, CI/CD, Selenium, SQLite, Jira, ServiceNow, Power Automate, Copilot Studio</div>
           </div>
         </div>
       </div>
@@ -389,6 +424,10 @@
           <span class="mono-tag">05 / RECOGNITION, EDUCATION &amp; LANGUAGES</span>
           <h2 class="section-title-sm">Awards &amp; academic foundation</h2>
           <ul class="cred-list">
+            <li>
+              <strong>1st Runner-Up — Accenture Hackathon (Dec 2026)</strong>
+              <span>ResQ: Self-Healing Dead Letter Queue</span>
+            </li>
             <li>
               <strong>ACE Award — Accenture (2026)</strong>
               <span>Excellence in engineering delivery</span>
